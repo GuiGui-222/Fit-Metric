@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fit Metric – Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0e0e12;
+      --card: #191920;
+      --text: #e7e4f0;
+      --muted: #acaab5;
+      --accent: #c0c1ff;
+      --border: #2c2c38;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f7f7fb;
+        --card: #ffffff;
+        --text: #1c1c24;
+        --muted: #5b5a66;
+        --accent: #4c4ecd;
+        --border: #e1e0ec;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 28px 16px 56px;
+    }
+    main { max-width: 780px; margin: 0 auto; }
+    header { margin-bottom: 24px; }
+    h1 { margin: 0 0 6px; font-size: 1.9rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 8px;
+      font-size: 1.08rem;
+      color: var(--accent);
+    }
+    p, li { margin: 0 0 8px; font-size: 0.96rem; }
+    ul { margin: 6px 0 0; padding-left: 20px; }
+    a { color: var(--accent); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Privacy Policy — Fit Metric</h1>
+      <div class="meta">
+        Package: <code>com.guigui.fitmetric</code> &bull; Developer: Gui Gui &bull; Effective Date: December 16, 2026
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Overview</h2>
+      <p>
+        Fit Metric is an offline-first mechanical engineering calculator application developed by Gui Gui.
+        We do not operate a Fit Metric user-account backend and do not upload your engineering inputs or calculation history to our own servers.
+      </p>
+    </section>
+
+    <section>
+      <h2>2. Data Stored Locally on Your Device</h2>
+      <ul>
+        <li><strong>App Preferences:</strong> Theme, unit system (Metric/Imperial), decimal precision, haptic feedback, and sound settings are stored locally in private app storage (<code>settings.json</code>).</li>
+        <li><strong>Calculation History:</strong> Saved calculation records are stored locally on your device in an SQLite database (<code>limit_fit_tolerance.db</code>).</li>
+        <li><strong>Purchase Entitlement Metadata:</strong> Verified Google Play purchase metadata (product ID, order ID, purchase token, and verification timestamp) is stored locally in private app storage (<code>entitlement.json</code>) so ad-free access persists offline.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Advertising &amp; Third-Party SDKs</h2>
+      <p>
+        The free version of Fit Metric displays adaptive banner advertisements provided by <strong>Google AdMob</strong> (Google Mobile Ads SDK). When advertisements are enabled, Google and its advertising partners may collect and process:
+      </p>
+      <ul>
+        <li>Android Advertising ID (<code>AD_ID</code>) and App Set ID</li>
+        <li>Approximate location derived from IP address</li>
+        <li>Device model, operating system version, app interactions (ad impressions/clicks), and SDK diagnostics for ad delivery, frequency capping, and fraud prevention</li>
+      </ul>
+      <p>
+        Learn more about how Google processes data at
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Google Privacy &amp; Terms</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>4. Consent Management &amp; Ad Personalization (UMP)</h2>
+      <p>
+        Where required by applicable privacy laws (such as the EEA, UK, and relevant US states), Fit Metric uses Google's User Messaging Platform (UMP) SDK to request your consent before loading advertisements.
+        Depending on your choice, advertisements may be personalized or non-personalized. You can review or update your consent preferences at any time inside the app via <strong>Settings &rarr; Privacy Options</strong>.
+      </p>
+    </section>
+
+    <section>
+      <h2>5. In-App Purchases (Google Play Billing)</h2>
+      <p>
+        The optional one-time purchase <strong>Fit Metric Premium – Remove Ads</strong> (<code>fit_metric_remove_ads</code>) is processed securely by Google Play.
+        Fit Metric does not collect or store payment card details. It receives purchase tokens and order metadata from Google Play Billing solely to verify, acknowledge, and restore your ad-free entitlement.
+      </p>
+    </section>
+
+    <section>
+      <h2>6. Data Retention, Security &amp; Deletion</h2>
+      <ul>
+        <li>All third-party SDK network communication (AdMob, UMP, Play Billing) is encrypted in transit via HTTPS/TLS.</li>
+        <li>You can delete your local calculation history at any time in <strong>Settings &rarr; Clear Calculation History</strong>.</li>
+        <li>You can reset or delete your Android Advertising ID in your device's <strong>Android Settings &rarr; Privacy &rarr; Ads</strong>.</li>
+        <li>Uninstalling Fit Metric removes all locally stored application files and databases.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>7. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or Fit Metric's data practices, please contact:<br />
+        <strong>Gui Gui</strong> &mdash; <a href="mailto:enquiry.guigui@gmail.com">enquiry.guigui@gmail.com</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
